@@ -116,7 +116,7 @@ for (const [name, settings, error] of [
         if (settings.modelError) throw settings.modelError;
         return { outputs: settings.outputShape === null ? [] : [{ shape: settings.outputShape ?? [1, 2] }] };
       } },
-      '../../assets/model/labels.txt': 1, '../../assets/model/medicinal_model_oct_9.tflite': 2,
+      '../../assets/model/labels.txt': 1, '../../assets/model/medicinal_model_v3.tflite': 2,
     }).useTFLite;
     hook();
     await flush();
@@ -141,7 +141,7 @@ test('a failed shared model load is retried after all consumers leave', async ()
       if (++loads === 1) throw new Error('transient load failure');
       return { outputs: [{ shape: [1, 2] }] };
     } },
-    '../../assets/model/labels.txt': 1, '../../assets/model/medicinal_model_oct_9.tflite': 2,
+    '../../assets/model/labels.txt': 1, '../../assets/model/medicinal_model_v3.tflite': 2,
   }).useTFLite;
   hook(); hook();
   await flush();

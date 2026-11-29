@@ -35,7 +35,7 @@ Hanap Medisina Offline is a self-contained plant identification and reference ap
 │              Data Layer                      │
 │   src/data/plants.json (plant database)      │
 │   src/data/homeFeed.json (feed config)       │
-│   assets/model/medicinal_model.tflite        │
+│   assets/model/medicinal_model_v3.tflite        │
 │   assets/images/plants/ (plant photos)       │
 └──────────────────────────────────────────────┘
 ```
@@ -159,7 +159,7 @@ hanap-medisina-offline/
     ├── images/                 # App icons, plant photos, placeholders
     │   └── plants/             # Plant-specific images
     └── model/
-        ├── medicinal_model.tflite  # TFLite classification model
+        ├── medicinal_model_v3.tflite  # TFLite classification model
         └── labels.txt              # Model output labels
 ```
 
@@ -178,12 +178,20 @@ hanap-medisina-offline/
    };
    ```
 
-4. **Retrain the model** — If you want the camera to identify the new plant, retrain the TFLite model with images of the new species and replace `assets/model/medicinal_model.tflite`. Update `assets/model/labels.txt` with the new label.
+4. **Retrain the model** — If you want the camera to identify the new plant, retrain the TFLite model with images of the new species and replace `assets/model/medicinal_model_v3.tflite`. Update `assets/model/labels.txt` with the new label.
+
+## Current on-device model
+
+The November 29, 2026 update bundles `assets/model/medicinal_model_v3.tflite` with the supplied `labels.txt` in its original output order. It recognizes 16 plant classes, including Bayabas and Guyabano, plus Unknown. These are the model's trained classes; the offline Library includes additional reference plants.
+
+The model accepts float32 RGB input shaped `[1, 224, 224, 3]` and returns `[1, 17]` probabilities. The existing image pipeline preserves aspect ratio, pads to 224 × 224, and supplies raw 0–255 pixels; the model contains its own rescaling. Unknown predictions remain outside the plant catalog, and the existing 0.35 confidence cutoff is unchanged.
+
+Model SHA-256: `50335c3d7b7952ff79795c281c5962deb2d5b7804d7c3a2505f38ab0d6e33ee9`.
 
 ## How to Update the TFLite Model
 
 1. Train your updated model and export it as a `.tflite` file
-2. Replace `assets/model/medicinal_model.tflite` with the new model file
+2. Replace `assets/model/medicinal_model_v3.tflite` with the new model file
 3. Update `assets/model/labels.txt` with the correct output labels (one per line)
 4. The model is loaded at runtime by `src/hooks/useTFLite.ts` — no code changes needed if the input/output shapes remain the same
 

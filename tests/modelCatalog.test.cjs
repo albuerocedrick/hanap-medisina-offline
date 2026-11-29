@@ -14,7 +14,7 @@ const { getPlantIdForModelLabel } = loaded.exports;
 const labels = fs.readFileSync(path.resolve(__dirname, '../assets/model/labels.txt'), 'utf8').trim().split(/\r?\n/);
 const catalogs = ['en', 'tl'].map(language => require(`../src/data/plants_${language}.json`));
 
-test('the active TFLite output matches the 14 plants plus Unknown labels', () => {
+test('the active TFLite output matches the 16 plants plus Unknown labels', () => {
   const hookPath = path.resolve(__dirname, '../src/hooks/useTFLite.ts');
   const modelRequire = fs.readFileSync(hookPath, 'utf8').match(/require\("([^"\n]+\.tflite)"\)/);
   assert.ok(modelRequire, 'the active model must be bundled');
@@ -31,6 +31,13 @@ test('the active TFLite output matches the 14 plants plus Unknown labels', () =>
   };
   const subgraphs = pointer(field(bytes.readUInt32LE(0), 2));
   const graph = pointer(subgraphs + 4);
+  const inputIndices = pointer(field(graph, 1));
+  assert.equal(bytes.readUInt32LE(inputIndices), 1);
+  const inputIndex = bytes.readInt32LE(inputIndices + 4);
+  const tensorList = pointer(field(graph, 0));
+  const inputTensor = pointer(tensorList + 4 + inputIndex * 4);
+  const inputShape = pointer(field(inputTensor, 0));
+  assert.deepEqual(Array.from({ length: bytes.readUInt32LE(inputShape) }, (_, i) => bytes.readInt32LE(inputShape + 4 + i * 4)), [1, 224, 224, 3]);
   const outputs = pointer(field(graph, 2));
   assert.equal(bytes.readUInt32LE(outputs), 1);
   const tensorIndex = bytes.readInt32LE(outputs + 4);
@@ -39,14 +46,14 @@ test('the active TFLite output matches the 14 plants plus Unknown labels', () =>
   const shape = pointer(field(tensor, 0));
   const dimensions = Array.from({ length: bytes.readUInt32LE(shape) }, (_, i) => bytes.readInt32LE(shape + 4 + i * 4));
   assert.deepEqual(dimensions, [1, labels.length]);
-  assert.equal(labels.length, 15);
-  assert.equal(labels.filter(label => getPlantIdForModelLabel(label) !== null).length, 14);
+  assert.deepEqual(labels, ['Bayabas', 'Guyabano', 'Kamaria', 'Katakataka', 'Lagundi', 'Litlit', 'Madre cacao', 'Makabuhay', 'Mango', 'Oregano', 'Pansit-Pansitan', 'Sambong', 'Serpentina', 'Tawa-tawa', 'Tsaang gubat', 'Tubang Bakod', 'Unknown']);
+  assert.equal(labels.filter(label => getPlantIdForModelLabel(label) !== null).length, 16);
   assert.equal(labels.filter(label => getPlantIdForModelLabel(label) === null).length, 1);
 });
 
 test('every trained plant links to a complete offline entry in both languages', () => {
   const trainedIds = labels.map(getPlantIdForModelLabel).filter(Boolean);
-  assert.equal(new Set(trainedIds).size, 14);
+  assert.equal(new Set(trainedIds).size, 16);
   for (const catalog of catalogs) {
     assert.equal(new Set(catalog.map(plant => plant.id)).size, catalog.length);
     for (const id of trainedIds) {

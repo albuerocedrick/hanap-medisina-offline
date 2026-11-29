@@ -56,7 +56,7 @@ test('TFLite loads once for concurrent consumers, ignores late loads after clean
       return new Promise(resolve => { resolveLoad = resolve; });
     } },
     '../../assets/model/labels.txt': 1,
-    '../../assets/model/medicinal_model_oct_9.tflite': 2,
+    '../../assets/model/medicinal_model_v3.tflite': 2,
   }).useTFLite;
   hook();
   hook();

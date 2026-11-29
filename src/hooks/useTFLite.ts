@@ -12,7 +12,7 @@ async function loadResource(): Promise<ModelResource> {
   if (!localUri) throw new Error("Failed to load model labels");
   const text = await FileSystem.readAsStringAsync(localUri);
   const labels = text.split(/\r?\n/).map(label => label.trim()).filter(Boolean);
-  const model = await loadTensorflowModel(require("../../assets/model/medicinal_model_oct_9.tflite"));
+  const model = await loadTensorflowModel(require("../../assets/model/medicinal_model_v3.tflite"));
   const shape = model.outputs[0]?.shape;
   if (labels.length !== shape?.[shape.length - 1]) {
     throw new Error("The model output does not match the bundled labels");
