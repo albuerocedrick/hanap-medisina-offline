@@ -19,6 +19,7 @@ export interface ResearchEntry {
   summary: string;
   reference: string;
   year: number;
+  sourceUrl?: string;
 }
 
 export interface ComparisonTraits {

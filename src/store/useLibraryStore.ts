@@ -22,6 +22,7 @@ import {
 } from "@/src/services/localLibrary";
 import { searchPlantNames } from "@/src/services/plantSearch";
 import { sortPlantsByName } from "@/src/services/plantCatalog";
+import { useSettingsStore } from "@/src/store/useSettingsStore";
 import { plantMatchesIllness } from "@/src/services/illnessCatalog";
 
 
@@ -262,7 +263,8 @@ export const selectDisplayedPlants = (() => {
   let result: MedicinalPlant[] = [];
   return (state: LibraryStore): MedicinalPlant[] => {
     const { plants, activeCategory, activeSymptom, activePreparationMethod, searchQuery, showFavoritesOnly, favoriteIds } = state;
-    const inputs = [plants, activeCategory, activeSymptom, activePreparationMethod, searchQuery, showFavoritesOnly, showFavoritesOnly ? favoriteIds : null];
+    const { language } = useSettingsStore.getState();
+    const inputs = [plants, language, activeCategory, activeSymptom, activePreparationMethod, searchQuery, showFavoritesOnly, showFavoritesOnly ? favoriteIds : null];
     if (inputs.every((value, index) => value === previous[index])) return result;
     previous = inputs;
     let filtered = plants;
@@ -270,7 +272,7 @@ export const selectDisplayedPlants = (() => {
     if (activeSymptom) filtered = filtered.filter(plant => plantMatchesIllness(plant, activeSymptom));
     if (activePreparationMethod) filtered = filtered.filter(plant => plant.details?.preparation?.some(prep => prep.method.toLowerCase().includes(activePreparationMethod.toLowerCase())));
     if (showFavoritesOnly) filtered = filtered.filter(plant => favoriteIds.has(plant.id));
-    result = sortPlantsByName(searchQuery ? searchPlantNames(filtered, searchQuery) : filtered);
+    result = sortPlantsByName(searchQuery ? searchPlantNames(filtered, searchQuery) : filtered, language);
     return result;
   };
 })();

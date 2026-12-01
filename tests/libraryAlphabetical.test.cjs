@@ -5,8 +5,18 @@ const { environment } = require('./helpers/renderApp.cjs');
 
 const libraryPath = 'app/(tabs)/library/index.tsx';
 const expected = {
-  en: 'aloe-vera alugbati banaba bayabas calamansi dila-dila gumamela guyabano insulin-plant kamaria kamias katakataka lagundi litlit madre-cacao makabuhay malunggay mango niyog-niyogan oregano pandan pansit-pansitan sambong serpentina suha tamarind tanglad tawa-tawa tsaang-gubat tuba-tuba'.split(' '),
-  tl: 'alugbati banaba bayabas dila-dila gumamela guyabano insulin-plant calamansi kamaria kamias katakataka lagundi litlit madre-cacao makabuhay malunggay mango niyog-niyogan oregano pandan pansit-pansitan aloe-vera sambong tamarind serpentina suha tanglad tawa-tawa tsaang-gubat tuba-tuba'.split(' '),
+  en: `
+    aloe-vera alugbati ashwagandha banaba bayabas calamansi dandelion sage dila-dila gumamela
+    guyabano insulin-plant kamaria kamias katakataka lagundi litlit madre-cacao makabuhay malunggay
+    mango niyog-niyogan oregano pandan pansit-pansitan peppermint echinacea sambong serpentina suha
+    tamarind tanglad tawa-tawa tea-plant tsaang-gubat tuba-tuba
+  `.trim().split(/\s+/),
+  tl: `
+    alugbati ashwagandha banaba bayabas dila-dila gumamela guyabano tea-plant insulin-plant calamansi
+    kamaria kamias dandelion sage katakataka lagundi echinacea litlit madre-cacao makabuhay
+    malunggay mango niyog-niyogan oregano pandan pansit-pansitan peppermint aloe-vera sambong tamarind
+    serpentina suha tanglad tawa-tawa tsaang-gubat tuba-tuba
+  `.trim().split(/\s+/),
 };
 const ids = plants => plants.map(plant => plant.id);
 const rendered = tree => tree.root.findByType('FlatList').props.data.flat();

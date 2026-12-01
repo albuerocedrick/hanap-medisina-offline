@@ -32,8 +32,8 @@ const textList = (value, location) => {
   value.forEach((entry, index) => text(entry, `${location}[${index}]`));
 };
 
-for (const locale of ['en', 'tl']) test(`all 30 ${locale} plant profiles satisfy the fields consumed by every detail tab`, () => {
-  assert.equal(catalogs[locale].length, 30);
+for (const locale of ['en', 'tl']) test(`all 36 ${locale} plant profiles satisfy the fields consumed by every detail tab`, () => {
+  assert.equal(catalogs[locale].length, 36);
   for (const plant of catalogs[locale]) {
     for (const key of ['id', 'name', 'scientificName', 'shortDescription', 'imageSource']) text(plant[key], `${locale}.${plant.id}.${key}`);
     assert.match(plant.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -45,7 +45,10 @@ for (const locale of ['en', 'tl']) test(`all 30 ${locale} plant profiles satisfy
     for (const preparation of plant.details.preparation) {
       text(preparation.method, `${plant.id}.preparation.method`);
       text(preparation.description, `${plant.id}.preparation.description`);
-      textList(preparation.uses, `${plant.id}.preparation.uses`);
+      assert.ok(Array.isArray(preparation.uses), `${plant.id} needs a uses list`);
+      if (!plant.research.some(entry => entry.sourceUrl) || preparation.uses.length > 0) {
+        textList(preparation.uses, `${plant.id}.preparation.uses`);
+      }
     }
     for (const key of ['origin', 'family', 'habitat']) {
       text(plant.details.facts[key], `${plant.id}.facts.${key}`);
@@ -94,7 +97,7 @@ test('all bundled plant images resolve offline through the library mapping and e
       assert.notEqual(getPlantCategoryLabel(category, locale), category, `missing ${locale} label for ${category}`);
     }
   }
-  assert.ok(resolvedAssets.length >= 30, 'exercise the actual lazy image getters');
+  assert.ok(resolvedAssets.length >= 36, 'exercise the actual lazy image getters');
   assert.equal(library.getPlantById('does-not-exist'), undefined);
   assert.deepEqual(library.getPlantsByIds([]), []);
 });

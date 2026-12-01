@@ -18,8 +18,8 @@ const properSourceNames = new Set([
   'Philippine Traditional Knowledge Digital Library: Piper retrofractum',
 ]);
 
-test('all 30 Tagalog profiles translate narrative text and retain numeric information', () => {
-  assert.equal(tagalog.length, 30);
+test('all 36 Tagalog profiles translate narrative text and retain numeric information', () => {
+  assert.equal(tagalog.length, 36);
   function compare(source, translated, location) {
     if (typeof source === 'string') {
       assert.equal(typeof translated, 'string', location);
@@ -52,6 +52,7 @@ test('language-specific display text preserves IDs, scientific names, citations,
     translated.research.forEach((study, index) => {
       assert.equal(study.reference, source.research[index].reference);
       assert.equal(study.year, source.research[index].year);
+      assert.equal(study.sourceUrl, source.research[index].sourceUrl);
     });
     for (const category of source.categories) {
       assert.notEqual(getPlantCategoryLabel(category, 'tl'), category);

@@ -11,7 +11,7 @@ import { useTheme } from "@/src/theme/useTheme";
 
 import { Ionicons } from "@expo/vector-icons";
 import React from "react";
-import { ScrollView, Text, View } from "react-native";
+import { Alert, Linking, ScrollView, Text, View } from "react-native";
 import { ResearchItem } from "@/src/services/localLibrary";
 
 import { StyleSheet } from "react-native";
@@ -51,6 +51,7 @@ function ResearchCard({ item, index }: ResearchCardProps) {
   const title = item.title?.trim() || t('details_untitled_study');
   const summary = item.summary?.trim();
   const reference = item.reference?.trim();
+  const sourceUrl = item.sourceUrl?.trim();
   const year =
     typeof item.year === "number" && item.year > 0 ? item.year : null;
 
@@ -99,8 +100,14 @@ function ResearchCard({ item, index }: ResearchCardProps) {
             style={{ marginRight: 6, marginTop: 1 }}
           />
           <Text
-            style={{ fontFamily: "Quicksand_500Medium", color: theme.textSecondary, fontSize: 11, fontStyle: "italic", flex: 1 }}
-            numberOfLines={2}
+            accessibilityRole={sourceUrl ? "link" : undefined}
+            onPress={sourceUrl ? () => {
+              void Linking.openURL(sourceUrl).catch(() => Alert.alert(t('details_link_error')));
+            } : undefined}
+            style={{
+              fontFamily: "Quicksand_500Medium", color: sourceUrl ? theme.accent : theme.textSecondary,
+              fontSize: 11, fontStyle: "italic", flex: 1, textDecorationLine: sourceUrl ? "underline" : "none",
+            }}
           >
             {reference}
           </Text>
@@ -150,7 +157,7 @@ export function ResearchTab({ research }: ResearchTabProps) {
       {/* Count header */}
       <View style={{ flexDirection: "row", alignItems: "center", marginBottom: 16, paddingLeft: 4 }}>
         <Text style={{ fontFamily: "Quicksand_600SemiBold", color: theme.textSecondary, fontSize: 12, textTransform: "uppercase", letterSpacing: 0.5 }}>
-          {t('details_studies_found').replace('{count}', safeResearch.length.toString())}
+          {t('details_references_found').replace('{count}', safeResearch.length.toString())}
         </Text>
       </View>
 

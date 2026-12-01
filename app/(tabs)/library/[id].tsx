@@ -4,7 +4,9 @@ import { BlurView } from "expo-blur";
 import React, { useEffect, useState } from "react";
 import {
   ActivityIndicator,
+  Alert,
   Image,
+  Linking,
   ScrollView,
   StyleSheet,
   Text,
@@ -41,6 +43,13 @@ import { ScreenHeader } from "@/src/components/ui/ScreenHeader";
 
 type TabKey = "details" | "research" | "cultivation" | "compare";
 
+const photoCredits = require("../../../assets/images/plants/photo-credits.json") as Array<{
+  target: string;
+  artist: string;
+  license: string;
+  licenseUrl: string;
+  source: string;
+}>;
 const PLACEHOLDER_IMAGE = require("../../../assets/images/plant-placeholder.jpg");
 
 export default function PlantDetailsScreen() {
@@ -215,6 +224,14 @@ export default function PlantDetailsScreen() {
   }
 
 
+  const credit = !imageError && plant.imageUrl
+    ? photoCredits.find((entry) => entry.target === plant.imageSource && entry.artist && entry.source && entry.licenseUrl)
+    : undefined;
+
+  const openCreditLink = (url: string) => {
+    void Linking.openURL(url).catch(() => Alert.alert(t('details_link_error')));
+  };
+
   // ─── Main Render ─────────────────────────────────────────────────────────
 
   return (
@@ -239,6 +256,19 @@ export default function PlantDetailsScreen() {
             onError={() => setImageError(true)}
           />
         </View>
+
+        {credit && (
+          <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8, paddingHorizontal: 24, paddingTop: 8 }}>
+            <Text accessibilityRole="link" onPress={() => openCreditLink(credit.source)}
+              style={{ color: theme.textSecondary, fontSize: 11, textDecorationLine: "underline" }}>
+              {t('details_photo_credit').replace('{artist}', credit.artist)}
+            </Text>
+            <Text accessibilityRole="link" onPress={() => openCreditLink(credit.licenseUrl)}
+              style={{ color: theme.textSecondary, fontSize: 11, textDecorationLine: "underline" }}>
+              {credit.license}
+            </Text>
+          </View>
+        )}
 
         {/* ─── Plant Header Info ───────────────────────────────────────── */}
         <View style={{ paddingHorizontal: 24, paddingTop: 20, paddingBottom: 16, backgroundColor: theme.bg }}>

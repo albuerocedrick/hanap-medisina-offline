@@ -377,3 +377,15 @@ Source: https://commons.wikimedia.org/wiki/File:Piper_retrofractum.jpg
 License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0
 
 Changes: Cropped to focus on leaves and JPEG encoded; no AI edits.
+
+## Additional library photographs (2026-12-01)
+
+The following iNaturalist and Wikimedia Commons photographs were resized or recompressed as JPEGs for offline use.
+The online originals and redistribution licenses are linked below. The JSON manifest records the source and bundled hashes.
+
+- `peppermint.jpg` (Mentha × piperita) by eugene_fruslov · [Original photograph](https://www.inaturalist.org/photos/84686580) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- `echinacea.jpg` (Echinacea purpurea) by Jason Swanson · [Original photograph](https://www.inaturalist.org/photos/154207782) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `tea-plant.jpg` (Camellia sinensis) by 胡正恆(Jackson Hu) · [Original photograph](https://www.inaturalist.org/photos/339550710) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- `ashwagandha.jpg` (Withania somnifera) by Andrew Hankey · [Original photograph](https://www.inaturalist.org/photos/273104609) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `sage.jpg` (Salvia officinalis) by Todd Boland · [Original photograph](https://www.inaturalist.org/photos/118166855) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- `dandelion.jpg` (Taraxacum officinale) by Syd Cannings · [Original photograph](https://www.inaturalist.org/photos/40586297) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

@@ -24,6 +24,8 @@ const categoryLabels: Record<string, { en: string; tl: string }> = {
   antiparasitic: { en: 'Antiparasitic', tl: 'Panlaban sa parasito' },
   antidiabetic: { en: 'Antidiabetic', tl: 'Pampababa ng asukal sa dugo' },
   'weight-management': { en: 'Weight management', tl: 'Pamamahala sa timbang' },
+  'heart-health': { en: 'Heart health', tl: 'Kalusugan ng puso' },
+  'herbal-research': { en: 'Herbal research', tl: 'Pananaliksik sa halamang-gamot' },
   cough: { en: 'Cough', tl: 'Ubo' },
 };
 

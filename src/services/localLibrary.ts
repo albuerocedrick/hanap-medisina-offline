@@ -41,6 +41,12 @@ const imageMap: Record<string, any> = {
   'litlit.png': require('../../assets/images/plants/litlit.png'),
   'dila-dila.jpg': require('../../assets/images/plants/dila-dila.jpg'),
   'insulin-plant.jpg': require('../../assets/images/plants/insulin-plant.jpg'),
+  'peppermint.jpg': require('../../assets/images/plants/peppermint.jpg'),
+  'echinacea.jpg': require('../../assets/images/plants/echinacea.jpg'),
+  'tea-plant.jpg': require('../../assets/images/plants/tea-plant.jpg'),
+  'ashwagandha.jpg': require('../../assets/images/plants/ashwagandha.jpg'),
+  'sage.jpg': require('../../assets/images/plants/sage.jpg'),
+  'dandelion.jpg': require('../../assets/images/plants/dandelion.jpg'),
 };
 
 const processPlants = (data: any[]): MedicinalPlant[] => {

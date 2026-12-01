@@ -2467,5 +2467,379 @@
       "stem": "Payat na umaakyat na tangkay na may ugat na kumakapit",
       "smell": "Mabango at maanghang ang bunga; hindi sapat ang amoy upang makilala ito"
     }
+  },
+  {
+    "id": "peppermint",
+    "name": "Peppermint (Menta)",
+    "scientificName": "Mentha × piperita",
+    "shortDescription": "Matapang ang amoy ng halamang ito na mula sa water mint at spearmint.",
+    "imageSource": "peppermint.jpg",
+    "categories": [
+      "digestive"
+    ],
+    "lookAlikeIds": [
+      "sage"
+    ],
+    "details": {
+      "localName": "Peppermint (Menta)",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Tsaa mula sa dahon na tradisyonal na ginagamit at kapsula ng langis na may espesyal na balot na sinuri sa matatanda.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Pinaghalong uri ng menta na nagmula sa Europa",
+        "family": "Lamiaceae",
+        "habitat": "Mamasa-masang taniman at paso"
+      },
+      "warnings": [
+        "Ilayo ang langis ng peppermint sa mukha ng sanggol at maliliit na bata. Maaaring magdulot ng hapdi sa sikmura ang pag-inom ng langis."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Katamtaman hanggang malamig",
+      "soil": "Mamasa-masa at mahusay ang daluyan ng tubig",
+      "sunlight": "Araw o bahagyang lilim",
+      "watering": "Panatilihing mamasa-masa ang lupa",
+      "propagation": "Putol na tangkay o paghahati",
+      "growthTime": "Kumakalat sa panahon ng pagtubo",
+      "tips": [
+        "Itanim sa paso upang makontrol ang pagkalat."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "Sa isang pagsusuri, maaaring mabawasan ang ilang sintomas ng irritable bowel syndrome sa pamamagitan ng kapsulang ito. Kaunti ang ebidensiya tungkol sa dahon at naiulat ang pag-akyat ng asido.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/peppermint-oil"
+      },
+      {
+        "title": "Randomisadong pagsubok ng langis ng peppermint para sa IBS",
+        "summary": "Walang makabuluhang pagkakaiba sa mga pangunahing sukatan ng pananakit ng tiyan o pangkalahatang ginhawa. Bumuti ang ilang pangalawang sukatan sa kapsulang naglalabas ng langis sa maliit na bituka.",
+        "reference": "Weerts ZZRM et al. Gastroenterology. 2020. PMID 31470006.",
+        "year": 2020,
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31470006/"
+      },
+      {
+        "title": "Tradisyonal na paggamit ng dahon ng peppermint",
+        "summary": "Itinala ng EMA ang tradisyonal na paggamit ng dahon ng peppermint para sa hindi pagkatunaw ng pagkain at kabag. Limitado ang klinikal na ebidensiya para sa dahon.",
+        "reference": "European Medicines Agency. Menthae piperitae folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/menthae-piperitae-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Magkapares at may ngiping gilid na dahon",
+      "flower": "Hanay ng maliliit na kulay rosas-lilang bulaklak",
+      "stem": "Parisukat na tangkay na may gumagapang na sanga",
+      "smell": "Matapang at malamig na amoy ng menta"
+    }
+  },
+  {
+    "id": "echinacea",
+    "name": "Lilang Echinacea",
+    "scientificName": "Echinacea purpurea",
+    "shortDescription": "Pangmatagalang halamang mula sa Hilagang Amerika na may lilang bulaklak at nakaumbok na gitna.",
+    "imageSource": "echinacea.jpg",
+    "categories": [
+      "respiratory"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Lilang Echinacea",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Sinuri para sa sipon ang pinigang katas mula sa mga bahagi sa ibabaw ng lupa, kabilang ang mga dahon.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Silangan at gitnang bahagi ng Estados Unidos",
+        "family": "Asteraceae",
+        "habitat": "Damuhan at kalat-kalat na kakahuyan"
+      },
+      "warnings": [
+        "Maaaring magdulot ng allergy ang echinacea at kung minsan ay malubha ito. Magtanong sa doktor bago ito gamitin kasabay ng gamot na nagpapahina sa resistensiya."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Katamtamang klima",
+      "soil": "Karaniwang lupang mahusay ang daluyan ng tubig",
+      "sunlight": "Direktang araw",
+      "watering": "Diligan habang nagpapaugat",
+      "propagation": "Binhi o paghahati ng halaman",
+      "growthTime": "Madalas mamulaklak kapag matatag na ang ugat",
+      "tips": [
+        "Mag-iwan ng ilang tuyong bulaklak na may binhi para sa mga ibon."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "Maaaring bahagyang bumaba ang posibilidad na sipunin sa ilang pag-aaral ng echinacea. Hindi pa malinaw kung umiikli ang sipon dahil iba-iba ang uri ng halaman at preparasyong sinuri.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/echinacea"
+      },
+      {
+        "title": "Pagsubok na may placebo ng Echinacea purpurea para sa sipon",
+        "summary": "Sa pagsubok sa pinatuyong katas, walang makabuluhang pagkakaiba sa tindi o tagal ng sintomas kumpara sa placebo.",
+        "reference": "Yale SH, Liu K. Arch Intern Med. 2004. PMID 15197051.",
+        "year": 2004,
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15197051/"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Magaspang at matulis na dahon",
+      "flower": "Nakabiting lilang talulot sa paligid ng matinik na gitna",
+      "stem": "Tuwid at mabalahibong tangkay",
+      "smell": "Banayad na amoy ng bulaklak"
+    }
+  },
+  {
+    "id": "tea-plant",
+    "name": "Halaman ng Tsaa (Green Tea)",
+    "scientificName": "Camellia sinensis",
+    "shortDescription": "Laging luntiang palumpong na pinagmumulan din ng black tea at oolong.",
+    "imageSource": "tea-plant.jpg",
+    "categories": [
+      "heart-health"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Halaman ng Tsaa (Green Tea)",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Green tea na tinimpla mula sa dahon at matapang na katas ng dahon na sinuri sa mga klinikal na pagsubok.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Silangan at Timog-silangang Asya",
+        "family": "Theaceae",
+        "habitat": "Mahalumigmig na dalisdis at taniman ng tsaa"
+      },
+      "warnings": [
+        "May caffeine ang tsaa. Bihirang naiulat ang pinsala sa atay, karaniwang sa gumagamit ng tablet o kapsulang may puro at matapang na katas."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Mahalumigmig at katamtaman hanggang mainit",
+      "soil": "Maasim at matabang lupang mahusay magpaagos ng tubig",
+      "sunlight": "Araw o bahagyang lilim",
+      "watering": "Regular na dilig at maayos na daluyan ng tubig",
+      "propagation": "Binhi o bahagyang makahoy na pinagputulan",
+      "growthTime": "Ilang taon bago regular na makapag-ani",
+      "tips": [
+        "Putulan ang matatag na palumpong para madaling abutin ang mga bagong usbong."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "May bahagyang pagbaba ng LDL at kabuuang kolesterol sa mga pagsubok. Katas na suplemento ang madalas sinuri, kaya hindi direktang mailalapat ang resulta sa tinimplang tsaa.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/green-tea"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Makintab na dahong may ngiping gilid",
+      "flower": "Puting bulaklak na may dilaw na gitna",
+      "stem": "Makahoy na palumpong na laging luntian",
+      "smell": "Sariwang amoy ng dahon kapag dinurog"
+    }
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Ashwagandha",
+    "scientificName": "Withania somnifera",
+    "shortDescription": "Maliit na palumpong na may kulay kahel-pulang bungang nababalutan ng manipis na supot. Ugat ang karaniwang sangkap ng suplemento.",
+    "imageSource": "ashwagandha.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Ashwagandha",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Sinuri sa mga klinikal na pag-aaral ang katas ng ugat at ang pinagsamang katas ng ugat at dahon.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Timog at kanlurang Asya hanggang ilang bahagi ng Aprika",
+        "family": "Solanaceae",
+        "habitat": "Tuyong palumpungan at bukas na lupa"
+      },
+      "warnings": [
+        "Iwasan kung buntis o nagpapasuso. May bihirang ulat ng pinsala sa atay. Magtanong sa doktor tungkol sa posibleng interaksiyon sa gamot para sa thyroid."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Mainit at medyo tuyo",
+      "soil": "Mabuhangin o buhaghag na lupang madaling magpaagos ng tubig",
+      "sunlight": "Direktang araw",
+      "watering": "Kaunting dilig kapag matatag na",
+      "propagation": "Mula sa binhi",
+      "growthTime": "Ilang buwan bago gumulang",
+      "tips": [
+        "Iwasang mababad sa tubig."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "Maaaring makatulong ang ilang produkto sa stress at hirap matulog. Kadalasang maliit ang mga pagsubok, iba-iba ang produkto, at hindi pa malinaw ang epekto sa pagkabalisa o ang pangmatagalang paggamit.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/ashwagandha"
+      },
+      {
+        "title": "Mga preparasyon ng ugat at dahon sa pananaliksik",
+        "summary": "Inilarawan ng NIH ang mga pagsubok sa katas ng ugat at sa pinagsamang katas ng ugat at dahon. Hindi matutukoy sa pagsubok ng pinaghalong katas ang epekto ng dahon lamang.",
+        "reference": "NIH Office of Dietary Supplements. Ashwagandha health professional fact sheet.",
+        "year": 0,
+        "sourceUrl": "https://ods.od.nih.gov/factsheets/ashwagandha-HealthProfessional/"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Hugis-itlog at mapusyaw na berdeng dahon",
+      "flower": "Maliliit na berdeng-dilaw na bulaklak",
+      "stem": "Nagsasangang tangkay na may bungang nababalutan ng supot",
+      "smell": "Matapang ang amoy-lupa ng ugat"
+    }
+  },
+  {
+    "id": "sage",
+    "name": "Karaniwang Sage",
+    "scientificName": "Salvia officinalis",
+    "shortDescription": "Mabangong halamang panluto na may malambot na dahong abuhing-berde.",
+    "imageSource": "sage.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Karaniwang Sage",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Dahong panluto at tsaa o katas ng dahon na naitala sa paggamit bilang halamang-gamot.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Rehiyon ng Mediteraneo",
+        "family": "Lamiaceae",
+        "habitat": "Tuyo at maaraw na lupa"
+      },
+      "warnings": [
+        "May thujone ang karaniwang sage at maaari itong maging nakalalason sa mataas na dami. Iwasan ang daming panggamot kung buntis."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Katamtaman at may tuyong panahon",
+      "soil": "Lupang madaling magpaagos ng tubig",
+      "sunlight": "Direktang araw",
+      "watering": "Katamtamang dilig at bawasan kapag matatag na",
+      "propagation": "Putol na tangkay o binhi",
+      "growthTime": "Pangmatagalan at may dahon sa panahon ng pagtubo",
+      "tips": [
+        "Putulan pagkatapos mamulaklak upang mapanatili ang hugis."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "Ayon sa ilang maliliit na pag-aaral, maaaring mabawasan ang dalas ng biglang pag-init ng katawan sa menopause. Kulang pa ang ebidensiya para sa tiyak na konklusyon.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/sage"
+      },
+      {
+        "title": "Tradisyonal na paggamit ng dahon ng karaniwang sage",
+        "summary": "Itinala ng EMA ang tradisyonal na paggamit ng dahon ng sage para sa banayad na problema sa panunaw gaya ng kabag. Nakabatay ito sa matagal nang paggamit.",
+        "reference": "European Medicines Agency. Salviae officinalis folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Magkapares at kulubot na dahong abuhing-berde",
+      "flower": "Asul-lilang bulaklak na may dalawang labi",
+      "stem": "Makahoy na puno na may parisukat na murang mga usbong",
+      "smell": "Matapang na amoy-lupa at damo"
+    }
+  },
+  {
+    "id": "dandelion",
+    "name": "Karaniwang Dandelion",
+    "scientificName": "Taraxacum officinale",
+    "shortDescription": "Mababang halaman na may dilaw na bulaklak at binhing tinatangay ng hangin.",
+    "imageSource": "dandelion.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Karaniwang Dandelion",
+      "preparation": [
+        {
+          "method": "Karaniwan at pinag-aralang anyo",
+          "description": "Naitala sa tradisyonal na paggamit bilang halamang-gamot ang tsaa, katas, at pinigang katas ng dahon.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Europa at Asya, kumalat na sa maraming lugar",
+        "family": "Asteraceae",
+        "habitat": "Damuhan, parang at lupang nagalaw"
+      },
+      "warnings": [
+        "Hindi tiyak ang kaligtasan sa daming higit sa karaniwang pagkain. Magtanong sa doktor bago gumamit ng suplemento kung umiinom ng pampaihi o iba pang gamot."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Katamtamang klima",
+      "soil": "Tumutubo sa maraming uri ng lupa",
+      "sunlight": "Araw o bahagyang lilim",
+      "watering": "Katamtamang halumigmig",
+      "propagation": "Mula sa binhi",
+      "growthTime": "Maaaring mamulaklak sa unang panahon",
+      "tips": [
+        "Alisin ang mga bunga bago kumalat ang binhi."
+      ]
+    },
+    "research": [
+      {
+        "title": "Buod ng ebidensiya at kaligtasan",
+        "summary": "Karamihan ng ebidensiya ay mula sa laboratoryo. Wala pang maaasahang pag-aaral sa tao na nagpapatunay ng pakinabang para sa anumang kondisyon.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/dandelion"
+      },
+      {
+        "title": "Tradisyonal na paggamit ng dahon ng dandelion",
+        "summary": "Itinala ng EMA ang tradisyonal na paggamit ng dahon ng dandelion upang dumami ang ihi sa banayad na problema sa pag-ihi. Tradisyon ang batayan at kulang ang klinikal na ebidensiya.",
+        "reference": "European Medicines Agency. Taraxaci folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Malalim ang mga ngipin sa gilid ng dahong nakalapat nang pabilog",
+      "flower": "Iisang dilaw na bulaklak sa bawat tangkay",
+      "stem": "Hungkahong tangkay na walang dahon at may malagatas na katas",
+      "smell": "Mahina ang halimuyak ng bulaklak"
+    }
   }
 ]

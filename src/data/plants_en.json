@@ -2453,5 +2453,379 @@
       "stem": "Slender climbing stems with attachment roots",
       "smell": "The fruits are aromatic and peppery; smell alone is not diagnostic"
     }
+  },
+  {
+    "id": "peppermint",
+    "name": "Peppermint",
+    "scientificName": "Mentha × piperita",
+    "shortDescription": "A strongly scented hybrid of water mint and spearmint.",
+    "imageSource": "peppermint.jpg",
+    "categories": [
+      "digestive"
+    ],
+    "lookAlikeIds": [
+      "sage"
+    ],
+    "details": {
+      "localName": "Peppermint",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Leaf infusions used traditionally and enteric-coated peppermint oil capsules studied in adults.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Hybrid mint of European origin",
+        "family": "Lamiaceae",
+        "habitat": "Moist beds and containers"
+      },
+      "warnings": [
+        "Keep peppermint oil away from the face of infants and young children. Oral oil may cause heartburn."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Mild to cool",
+      "soil": "Moist, well-drained soil",
+      "sunlight": "Sun or partial shade",
+      "watering": "Keep the soil evenly moist",
+      "propagation": "Stem cuttings or division",
+      "growthTime": "Spreads during the growing season",
+      "tips": [
+        "Grow in a container to control its runners."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "A review found that enteric-coated peppermint oil may improve some irritable bowel syndrome symptoms. Evidence for the leaf is sparse, and reflux was a reported side effect.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/peppermint-oil"
+      },
+      {
+        "title": "Randomized trial of peppermint oil for IBS",
+        "summary": "The trial found no statistically significant benefit on its primary abdominal pain or overall relief measures. Some secondary measures improved with the small-intestinal-release capsules.",
+        "reference": "Weerts ZZRM et al. Gastroenterology. 2020. PMID 31470006.",
+        "year": 2020,
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31470006/"
+      },
+      {
+        "title": "Traditional use of peppermint leaf",
+        "summary": "The EMA documents traditional use of peppermint leaf preparations for indigestion and flatulence. Clinical evidence for the leaf is limited.",
+        "reference": "European Medicines Agency. Menthae piperitae folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/menthae-piperitae-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Opposite, toothed leaves",
+      "flower": "Spikes of small pinkish-purple flowers",
+      "stem": "Square stems with spreading runners",
+      "smell": "Strong cooling mint scent"
+    }
+  },
+  {
+    "id": "echinacea",
+    "name": "Purple Coneflower (Echinacea)",
+    "scientificName": "Echinacea purpurea",
+    "shortDescription": "A North American perennial with purple flower heads and raised central cones.",
+    "imageSource": "echinacea.jpg",
+    "categories": [
+      "respiratory"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Purple Coneflower (Echinacea)",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Pressed juice extracts from above-ground parts, including leaves, have been studied for colds.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Eastern and central United States",
+        "family": "Asteraceae",
+        "habitat": "Prairies and open woodland"
+      },
+      "warnings": [
+        "Echinacea can cause allergic reactions, sometimes severe. Ask a clinician before using it with immunosuppressants."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Temperate",
+      "soil": "Average, well-drained soil",
+      "sunlight": "Full sun",
+      "watering": "Water while establishing",
+      "propagation": "Seeds or division",
+      "growthTime": "Often flowers after establishment",
+      "tips": [
+        "Leave some spent seed heads for birds."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "Studies of echinacea products suggest a small reduction in the chance of catching a cold. Whether products shorten a cold remains uncertain, and studies used different species and preparations.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/echinacea"
+      },
+      {
+        "title": "Placebo-controlled trial of Echinacea purpurea for colds",
+        "summary": "A trial of a freeze-dried juice preparation found no significant difference in symptom severity or duration compared with placebo.",
+        "reference": "Yale SH, Liu K. Arch Intern Med. 2004. PMID 15197051.",
+        "year": 2004,
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15197051/"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Rough, pointed leaves",
+      "flower": "Drooping purple rays around a spiny cone",
+      "stem": "Upright hairy stems",
+      "smell": "Mild floral scent"
+    }
+  },
+  {
+    "id": "tea-plant",
+    "name": "Tea Plant (Green Tea)",
+    "scientificName": "Camellia sinensis",
+    "shortDescription": "An evergreen shrub whose leaves also produce black and oolong tea.",
+    "imageSource": "tea-plant.jpg",
+    "categories": [
+      "heart-health"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Tea Plant (Green Tea)",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Green tea brewed from leaves and concentrated leaf extracts studied in clinical trials.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "East and Southeast Asia",
+        "family": "Theaceae",
+        "habitat": "Humid mountain slopes and cultivated tea gardens"
+      },
+      "warnings": [
+        "Tea contains caffeine. Rare liver injury has been reported mainly with concentrated extract tablets or capsules."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Humid, mild to warm",
+      "soil": "Acidic, organic and well drained",
+      "sunlight": "Sun or light shade",
+      "watering": "Regular moisture with drainage",
+      "propagation": "Seeds or semi-hardwood cuttings",
+      "growthTime": "Several years to reach regular harvest",
+      "tips": [
+        "Prune established shrubs for accessible new growth."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "Trials suggest a small reduction in LDL and total cholesterol. Most studied extract supplements, so the findings cannot be applied directly to brewed tea.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/green-tea"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Glossy, toothed leaves",
+      "flower": "White flowers with yellow stamens",
+      "stem": "Woody evergreen shrub",
+      "smell": "Fresh, vegetal scent from crushed leaves"
+    }
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Ashwagandha",
+    "scientificName": "Withania somnifera",
+    "shortDescription": "A small shrub with orange-red berries enclosed by papery cups. Supplements commonly use the root.",
+    "imageSource": "ashwagandha.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Ashwagandha",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Clinical studies have tested root extracts and combined root-and-leaf extracts.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "South and West Asia to parts of Africa",
+        "family": "Solanaceae",
+        "habitat": "Dry scrub and open ground"
+      },
+      "warnings": [
+        "Avoid during pregnancy and breastfeeding. Rare liver injury has been reported. Ask a clinician about possible thyroid medicine interactions."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Warm and relatively dry",
+      "soil": "Sandy or loose, well-drained soil",
+      "sunlight": "Full sun",
+      "watering": "Water sparingly after establishment",
+      "propagation": "Seeds",
+      "growthTime": "Several months to maturity",
+      "tips": [
+        "Protect from standing water."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "Some preparations may help with stress and insomnia. Trials were often small, tested different products, and leave uncertainty about anxiety and long-term use.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/ashwagandha"
+      },
+      {
+        "title": "Root and leaf preparations in research",
+        "summary": "NIH describes trials of ashwagandha preparations made from the root alone or from roots and leaves together. Trials of combined extracts cannot determine the effect of the leaves by themselves.",
+        "reference": "NIH Office of Dietary Supplements. Ashwagandha health professional fact sheet.",
+        "year": 0,
+        "sourceUrl": "https://ods.od.nih.gov/factsheets/ashwagandha-HealthProfessional/"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Oval, dull-green leaves",
+      "flower": "Small, greenish-yellow flowers",
+      "stem": "Branching stems with cup-covered berries",
+      "smell": "Roots have a strong earthy scent"
+    }
+  },
+  {
+    "id": "sage",
+    "name": "Common Sage",
+    "scientificName": "Salvia officinalis",
+    "shortDescription": "An aromatic culinary shrub with soft, gray-green leaves.",
+    "imageSource": "sage.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Common Sage",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Culinary leaves and leaf infusions or extracts documented in herbal medicine.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Mediterranean region",
+        "family": "Lamiaceae",
+        "habitat": "Dry, sunny ground"
+      },
+      "warnings": [
+        "Common sage contains thujone, which may be toxic at high exposure. Avoid medicinal amounts during pregnancy."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Mild and seasonally dry",
+      "soil": "Well-drained soil",
+      "sunlight": "Full sun",
+      "watering": "Moderate, less once established",
+      "propagation": "Cuttings or seeds",
+      "growthTime": "Perennial, with leaves available in the growing season",
+      "tips": [
+        "Trim after flowering to maintain shape."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "A few small studies suggest common sage might reduce the frequency of menopausal hot flashes. Evidence remains too limited for firm conclusions.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/sage"
+      },
+      {
+        "title": "Traditional use of common sage leaf",
+        "summary": "The EMA documents traditional use of sage leaf preparations for mild digestive complaints such as bloating. This indication is based on longstanding use.",
+        "reference": "European Medicines Agency. Salviae officinalis folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/salviae-officinalis-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Opposite, wrinkled gray-green leaves",
+      "flower": "Blue-violet two-lipped flowers",
+      "stem": "Woody base and young square shoots",
+      "smell": "Strong, earthy herbal scent"
+    }
+  },
+  {
+    "id": "dandelion",
+    "name": "Common Dandelion",
+    "scientificName": "Taraxacum officinale",
+    "shortDescription": "A low-growing plant with yellow flower heads and wind-dispersed seeds.",
+    "imageSource": "dandelion.jpg",
+    "categories": [
+      "herbal-research"
+    ],
+    "lookAlikeIds": [],
+    "details": {
+      "localName": "Common Dandelion",
+      "preparation": [
+        {
+          "method": "Common and studied forms",
+          "description": "Leaf infusions, extracts, and expressed leaf juice are documented in traditional herbal medicine.",
+          "uses": []
+        }
+      ],
+      "facts": {
+        "origin": "Eurasia, now widely naturalized",
+        "family": "Asteraceae",
+        "habitat": "Lawns, meadows, and disturbed ground"
+      },
+      "warnings": [
+        "Safety above ordinary food amounts is uncertain. Ask a clinician about supplements if you take diuretics or other medicines."
+      ]
+    },
+    "cultivationGuide": {
+      "climate": "Temperate",
+      "soil": "Tolerates many soil types",
+      "sunlight": "Sun or partial shade",
+      "watering": "Moderate moisture",
+      "propagation": "Seeds",
+      "growthTime": "Can flower in the first season",
+      "tips": [
+        "Remove seed heads to limit spread."
+      ]
+    },
+    "research": [
+      {
+        "title": "Evidence and safety overview",
+        "summary": "Most evidence is from laboratory research. Reliable human evidence has not established a benefit for any health condition.",
+        "reference": "NIH National Center for Complementary and Integrative Health. Herbs at a Glance.",
+        "year": 0,
+        "sourceUrl": "https://www.nccih.nih.gov/health/dandelion"
+      },
+      {
+        "title": "Traditional use of dandelion leaf",
+        "summary": "The EMA documents traditional dandelion leaf use to increase urine output in minor urinary complaints. This use is based on tradition, with insufficient clinical evidence.",
+        "reference": "European Medicines Agency. Taraxaci folium.",
+        "year": 0,
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-folium"
+      }
+    ],
+    "comparisonTraits": {
+      "leaf": "Deeply toothed leaves in a basal rosette",
+      "flower": "Single yellow flower head per stalk",
+      "stem": "Hollow leafless flower stalk with milky sap",
+      "smell": "Little floral fragrance"
+    }
   }
 ]
